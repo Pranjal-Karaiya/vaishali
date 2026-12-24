@@ -346,7 +346,7 @@ function renderFooter() {
       <p>Your presence</p>
       <p>will make our celebration</p>
       <p>even more special.</p>
-      <p class="site-footer__sign">With love,<br>${weddingConfig.couple.displayName}</p>
+      <p class="site-footer__sign">With love,<br>Vaishali &amp; Pranjal</p>
       <p class="site-footer__copy">${weddingConfig.wedding.displayDate} · ${weddingConfig.location.display}</p>
     </div>
   `;
