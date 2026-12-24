@@ -1,5 +1,13 @@
 export const events = [
   {
+    date: '13 February 2027',
+    session: '6:00 PM onwards',
+    title: 'Mehendi',
+    guests: null,
+    description: 'An evening of henna, love and joyful celebrations.',
+    visual: 'mehendi'
+  },
+  {
     date: '14 February 2027',
     session: '7:30 PM',
     title: 'Ring Ceremony & Sangeet',
@@ -14,14 +22,6 @@ export const events = [
     guests: null,
     description: 'Wrapped in sunshine, blessings and new beginnings.',
     visual: 'haldi'
-  },
-  {
-    date: '15 February 2027',
-    session: '7:30 PM',
-    title: 'Barat',
-    guests: null,
-    description: 'The groom arrives with music, lights and celebration.',
-    visual: 'barat'
   },
   {
     date: '15 February 2027',
