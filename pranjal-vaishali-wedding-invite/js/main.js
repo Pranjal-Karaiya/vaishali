@@ -1,5 +1,5 @@
 import { weddingConfig } from './config.js?v=20261003-2';
-import { events, storyCopy, invitationCopy } from './data.js?v=20261003-2';
+import { events, storyCopy, invitationCopy } from './data.js?v=20261224-1';
 import { initCountdown } from './countdown.js?v=20261003-2';
 import { initGallery } from './gallery.js?v=20261003-2';
 import { initMusicControl } from './music.js?v=20261003-2';
@@ -346,7 +346,7 @@ function renderFooter() {
       <p>Your presence</p>
       <p>will make our celebration</p>
       <p>even more special.</p>
-      <p class="site-footer__sign">With love,<br>${weddingConfig.couple.displayName}</p>
+      <p class="site-footer__sign">With love,<br>Vaishali &amp; Pranjal</p>
       <p class="site-footer__copy">${weddingConfig.wedding.displayDate} · ${weddingConfig.location.display}</p>
     </div>
   `;
